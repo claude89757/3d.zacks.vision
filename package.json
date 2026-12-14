@@ -1,0 +1,32 @@
+{
+  "name": "tennis-3d-archive",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "vite",
+    "generate:placeholders": "node scripts/generate-placeholders.mjs",
+    "check": "node --experimental-strip-types scripts/check-hide-rules.mjs && node scripts/check-manifest.mjs",
+    "build": "npm run check && tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "verify": "node scripts/verify-interactions.mjs"
+  },
+  "dependencies": {
+    "react": "^19.2.3",
+    "react-dom": "^19.2.3",
+    "react-router-dom": "^7.11.0",
+    "three": "^0.182.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.7",
+    "@types/react-dom": "^19.2.3",
+    "@types/three": "^0.182.0",
+    "@vitejs/plugin-react": "^5.1.2",
+    "playwright": "^1.66.0",
+    "typescript": "^5.9.3",
+    "vite": "^7.3.0"
+  }
+}

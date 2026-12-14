@@ -1,0 +1,84 @@
+{
+  "rankingDate": "2026-12-14",
+  "note": "兹维列夫和莱巴金娜的正手、反手、发球都已换成 Astra 模型。文件缺失时画面显示尚未完成。",
+  "clips": [
+    {
+      "playerId": "zverev",
+      "nameZh": "兹维列夫",
+      "nameEn": "Alexander Zverev",
+      "gender": "men",
+      "rank": 1,
+      "stroke": "forehand",
+      "strokeZh": "正手",
+      "glb": "/models/zverev/forehand.glb",
+      "placeholder": false,
+      "source": "astra",
+      "revision": 2
+    },
+    {
+      "playerId": "zverev",
+      "nameZh": "兹维列夫",
+      "nameEn": "Alexander Zverev",
+      "gender": "men",
+      "rank": 1,
+      "stroke": "backhand",
+      "strokeZh": "反手",
+      "glb": "/models/zverev/backhand.glb",
+      "placeholder": false,
+      "source": "astra",
+      "revision": 2
+    },
+    {
+      "playerId": "zverev",
+      "nameZh": "兹维列夫",
+      "nameEn": "Alexander Zverev",
+      "gender": "men",
+      "rank": 1,
+      "stroke": "serve",
+      "strokeZh": "发球",
+      "glb": "/models/zverev/serve.glb",
+      "placeholder": false,
+      "source": "astra",
+      "revision": 2
+    },
+    {
+      "playerId": "rybakina",
+      "nameZh": "莱巴金娜",
+      "nameEn": "Elena Rybakina",
+      "gender": "women",
+      "rank": 1,
+      "stroke": "forehand",
+      "strokeZh": "正手",
+      "glb": "/models/rybakina/forehand.glb",
+      "placeholder": false,
+      "source": "astra",
+      "revision": 2
+    },
+    {
+      "playerId": "rybakina",
+      "nameZh": "莱巴金娜",
+      "nameEn": "Elena Rybakina",
+      "gender": "women",
+      "rank": 1,
+      "stroke": "backhand",
+      "strokeZh": "反手",
+      "glb": "/models/rybakina/backhand.glb",
+      "placeholder": false,
+      "source": "astra",
+      "revision": 2
+    },
+    {
+      "playerId": "rybakina",
+      "nameZh": "莱巴金娜",
+      "nameEn": "Elena Rybakina",
+      "gender": "women",
+      "rank": 1,
+      "stroke": "serve",
+      "strokeZh": "发球",
+      "glb": "/models/rybakina/serve.glb",
+      "placeholder": false,
+      "source": "astra",
+      "revision": 2
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+node_modules
+dist
+.wrangler
+.DS_Store
+*.local
+.vite
+playwright-report
+test-results
+
+# 本地调试产物
+.check/
+.verify/
+design/
+live/
+check-*.png
+scripts/_*
