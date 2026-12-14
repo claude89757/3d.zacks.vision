@@ -150,7 +150,7 @@ npm run generate:placeholders -- --force
 - 子文件夹「交付_现代前十」：<https://drive.google.com/drive/folders/1twj4CVa87EEeP1aKjLjW3MxpMtTvnnLM>
 - 子文件夹「扩充_现代选手」：在总文件夹内
 
-**注意：这些文件夹目前尚未公开分享，上面的链接要等维护者开放分享后才能访问。** 在此之前如需素材，请先通过 issue 联系维护者。
+这些文件夹已开放为「知道链接的任何人可查看」，打开上面的链接即可下载。
 
 素材的版权说明见 [ASSETS.md](ASSETS.md)。
 
